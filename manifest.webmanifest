@@ -1,0 +1,1 @@
+{"name":"My planner","short_name":"My planner","description":"할 일·일정·메모를 한곳에서","start_url":"/my-planner/","display":"standalone","background_color":"#f6f7f9","theme_color":"#f6f7f9","lang":"ko","scope":"/my-planner/","icons":[{"src":"icon-cat-calendar-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-cat-calendar-512.png","sizes":"512x512","type":"image/png"}]}
